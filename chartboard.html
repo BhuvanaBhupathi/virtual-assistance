@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>ADITYA - Virtual Assistant</title>
+    <link rel="shortcut icon" href="avatar.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="main">
+      <button id="button" style="float: right">
+        <a href="help.html">Help?</a>
+      </button>
+
+      <!-- New Search Bar Section -->
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button onclick="performSearch()">Search</button>
+      </div>
+      <div id="searchResults"></div>
+
+      <div class="image-container">
+        <div class="image">
+          <img src="bannu.png" alt="image" />
+        </div>
+        <h1>ADITYA'S</h1>
+        <p>I'm Virtual Assistant ADITYA, may I help you?</p>
+      </div>
+      <div class="input">
+        <button class="talk"><i class="fas fa-microphone-alt"></i></button>
+        <h1 class="content">Click me...</h1>
+      </div>
+      <select id="languageSelector">
+        <option value="en-US">English</option>
+        <option value="hi-IN">Hindi</option>
+        <option value="te-IN">Telugu</option>
+      </select>
+    </section>
+
+    <!-- JavaScript Files -->
+    <script src="langauages.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

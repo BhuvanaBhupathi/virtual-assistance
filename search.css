@@ -1,0 +1,25 @@
+* {
+  font-family: sans-serif;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+body {
+  background-color: rgb(0, 255, 191);
+}
+.logo{
+  width:150px;
+  height: auto;
+  border-radius: 20px;
+  border: 3px;
+}
+
+
+.main_container {
+  background-color: rgb(81, 0, 255);
+  width: 100px;
+  height: auto;
+  border: 5px dashed hsla(0, 0%, 0%, 0.955);
+   margin: auto;
+}
+l

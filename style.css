@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100;200;300;400;500;600;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+}
+.main .input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
+  height: 50px;
+  border-radius: 20px;
+  background: rgb(202 253 255 / 50%);
+}
+
+.main .input .content {
+  color: #aed0d0;
+  font-size: 15px;
+  margin-right: 20px;
+}
+.main .image-container .image {
+  width: 70%;
+  height: 70%;
+  align:center
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main .image-container .image img {
+  width: 350px;
+  align-items: center;
+  margin: left 100px;
+  margin-right: 100px;
+}
+
+.main .image-container h1 {
+  color: #e8d451;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 40px;
+  font-style: Old English Text MT;
+  font-style: oblique;
+}
+
+.main .image-container p {
+  color: #a6c71f;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.main {
+  min-height: 100vh;
+  position: relative;
+  width: 100%;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main .image-container {
+  padding: 10px;
+}
+.main {
+  min-height: 100vh;
+  position: relative;
+  width: 100%;
+  background: #1c1c1b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.image {
+  margin-left: 97px;
+  margin-right: auto;
+  width: 100%;
+  animation: rotate 5sduration infinite cubic-bezier(0.55, 0.055, 0.675, 0.19)
+    iteration-count direction fill-mode;
+}
+
+.main .image-container {
+  padding: 10px;
+}
+.main .input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
+  height: 50px;
+  border-radius: 20px;
+  background: rgba(170, 203, 200, 0.5);
+}
+
+.main .input .talk {
+  background: transparent;
+  outline: none;
+  border: none;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.main .input .talk i {
+  font-size: 20px;
+  color: #2a2b28;
+}
+
+.main .input .content {
+  color: #252828;
+  font-size: 15px;
+  margin-right: 20px;
+}
+
+#languageSelector {
+  margin: 17px;
+  padding: 8px;
+  font-size: 13px;
+  color: #333;
+  background-color: #c0ed78;
+  border: 2px solid #ff3700;
+  border-radius: 15px;
+  transition: border-color 0.3s, background-color 0.3s, color 0.3s;
+  cursor: pointer;
+  font-family: "Times New Roman";
+}
+
+#languageSelector:hover {
+  border-color: #f7e77d;
+  background-color: #f0d376;
+  color: #141314;
+  font-family: "Times New Roman";
+}
+
+.search {
+  width: 100%;
+  max-height: 0vh;
+  padding: 3%;
+  background-color: #0d0e0f;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: 97px;
+}
+
+.search-bar {
+  top: 0px;
+  width: 100%;
+  max-width: 290px;
+  height: 50%;
+  max-height: 50px;
+  background: rgb(23, 23, 26);
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border-radius: 40px;
+  padding: 20px 20px;
+  backdrop-filter: blur(4px) saturate(180%);
+}
+.search-bar {
+  background: transparent;
+  background-color: transparent;
+  flex: 1;
+  border: 0;
+  outline: none;
+  padding: 24px 24px;
+  font-size: 20px;
+  color: #cac7ff;
+}
+::placeholder {
+  color: #cac7ff;
+}
+.search-bar button img {
+  width: 20px;
+  background-color: transparent;
+}
+.search-bar button {
+  border: 0;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  background: #58629b;
+  cursor: pointer;
+  padding-right: -150px;
+  background-color: transparent;
+}
+
+
+.button {
+  float: inline-end;
+}
+/* Styles for the search results */
+#searchResults {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #0d0e0f;
+  border-radius: 10px;
+  width: 60%;
+  max-width: 600px;
+  color: #cac7ff;
+  font-size: 18px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+/* Style for individual result items */
+#searchResults p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Highlight search results on hover */
+#searchResults p:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  padding: 5px;
+}
+
+/* No results found style */
+#searchResults .no-results {
+  color: #f77;
+  font-style: italic;
+}
+
